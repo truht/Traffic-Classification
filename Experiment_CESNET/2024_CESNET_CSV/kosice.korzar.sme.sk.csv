@@ -1,0 +1,12 @@
+timestamp,length,direction,is_retransmission,is_out_of_order,flow_id
+35.0,26,FORWARD,False,False,209665
+36.0,2,FORWARD,False,False,209665
+37.0,2,FORWARD,False,False,209665
+38.0,9,FORWARD,False,False,209665
+201.0,8,BACKWARD,False,False,209665
+202.0,13,BACKWARD,False,False,209665
+203.0,4,BACKWARD,False,False,209665
+203.0,9,BACKWARD,False,False,209665
+203.0,3,BACKWARD,False,False,209665
+203.0,32,BACKWARD,False,False,209665
+204.0,136,BACKWARD,False,False,209665

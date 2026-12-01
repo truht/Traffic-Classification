@@ -1,0 +1,9 @@
+
+# Large experiment cache files
+Experiment_VNAT/test_cache.pkl
+Experiment_VNAT/train_cache.pkl
+Experiment_CESNET/train_cache.pkl
+
+# Ignore large experiment cache files
+Experiment_VNAT/*.pkl
+Experiment_CESNET/*.pkl
